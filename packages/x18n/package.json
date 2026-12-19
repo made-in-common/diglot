@@ -40,7 +40,7 @@
     "test": "vitest run"
   },
   "peerDependencies": {
-    "@x18n/core": "^0.1.10"
+    "@x18n/core": "^0.1.10 || ^0.2.0"
   },
   "dependencies": {
     "@diglot/comark": "workspace:*",
@@ -50,7 +50,7 @@
     "pathe": "^2.0.3"
   },
   "devDependencies": {
-    "@x18n/core": "0.1.10",
-    "@x18n/node": "0.1.10"
+    "@x18n/core": "0.2.0",
+    "@x18n/node": "0.2.0"
   }
 }
